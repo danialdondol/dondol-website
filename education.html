@@ -4,195 +4,180 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Education | Danial</title>
+  <meta name="description" content="Education history — UiTM Rembau, SMK Sultan Salahuddin Abdul Aziz Shah, and SK Raja Muda." />
+  <meta name="theme-color" content="#ffffff" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Education | Danial" />
+  <meta property="og:description" content="From that boy to this guy." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f1115'/><text x='50' y='70' font-size='58' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'>D</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <span class="stars"></span>
-  <span class="stars2"></span>
-  <span class="stars3"></span>
-  <span class="nebula-clouds"></span>
-  <span class="nebula-clouds2"></span>
-
-  <header id="top">
-    <div class="container">
-      <nav class="site-nav">
-        <a href="index.html" class="logo">Danial</a>
-
-        <input type="checkbox" id="nav-toggle" class="nav-toggle">
-        <label for="nav-toggle" class="nav-toggle-label">☰</label>
-
-        <ul class="nav-links">
+  <header class="site-header" id="top">
+    <div class="container bar">
+      <a href="index.html" class="wordmark">Danial</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <ul class="nav-list">
           <li><a href="biodata.html">Biodata</a></li>
           <li><a href="experience.html">Experience</a></li>
-          <li><a href="education.html">Education</a></li>
+          <li><a href="education.html" aria-current="page">Education</a></li>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
+    </div>
+  </header>
+  <div class="scrim" aria-hidden="true"></div>
 
-      <div class="hero">
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
         <h1>Education</h1>
         <p>From that boy to this guy.</p>
       </div>
     </div>
-  </header>
 
-  <main>
     <section class="section">
       <div class="container">
-
-        <!-- CURRENT STUDY -->
-        <h2>Current Studies</h2>
-
-        <div class="projects-grid">
-          <article class="project">
-            <h3>Universiti Teknologi MARA (UiTM)</h3>
-            <p><strong>Campus:</strong> UiTM Rembau, Negeri Sembilan</p>
-            <p><strong>Programme:</strong> Diploma in Information Management</p>
-            <p><strong>Status:</strong> Final Semester</p>
-
-            <!-- SLIDESHOW START -->
-            <figure class="slideshow-container">
-
-              <picture class="slide">
-                <img src="./PICTURE/UITM-LOGO.jpg" alt="UiTM Logo">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/UITM-CLASS.jpeg" alt="UiTM Classroom with Friends">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/UITM-FRIENDS.jpeg" alt="UiTM Friends Group Photo">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/UITM-GUYS.jpeg" alt="UiTM Friends Group Photo">
-              </picture>
-
-              <nav class="dots">
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-
-              </nav>
-
-            </figure>
-            <!-- SLIDESHOW END -->
-
-            <ul class="tags">
-              <li>Information Management</li>
-              <li>Records</li>
-              <li>Data</li>
-              <li>Technology</li>
-            </ul>
-          </article>
+        <div class="section-head">
+          <h2>Current studies</h2>
         </div>
 
-        <!-- SCHOOL EDUCATION -->
-        <h2>School Education</h2>
+        <div class="edu">
+          <article>
+            <div class="tl-head">
+              <h3>Universiti Teknologi MARA</h3>
+              <span class="meta">Final semester</span>
+            </div>
+            <p>UiTM Rembau, Negeri Sembilan — Diploma in Information Management.</p>
 
-        <div class="projects-grid">
+            <div class="slider" data-slider tabindex="0" role="group" aria-roledescription="carousel" aria-label="UiTM photos">
+              <div class="slide is-active"><img src="PICTURE/UITM-CLASS.jpeg" alt="UiTM classroom with friends" width="1080" height="810" fetchpriority="high" /></div>
+              <div class="slide"><img src="PICTURE/UITM-FRIENDS.jpeg" alt="UiTM friends group photo" width="607" height="1080" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/UITM-GUYS.jpeg" alt="UiTM friends group photo" width="960" height="1280" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/UITM-LOGO.jpg" alt="UiTM logo" width="320" height="180" loading="lazy" /></div>
 
-          <!-- PRIMARY SCHOOL -->
-          <article class="project">
-            <h3>Primary School</h3>
-            <p><strong>School:</strong> SK Raja Muda Seksyen 4, Shah Alam</p>
+              <div class="slider-nav">
+                <button data-prev aria-label="Previous photo">‹</button>
+                <button data-next aria-label="Next photo">›</button>
+              </div>
+              <div class="dots" role="tablist" aria-label="Choose photo">
+                <button class="dot is-active" role="tab" aria-selected="true" aria-label="Photo 1"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 2"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 3"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 4"></button>
+              </div>
+            </div>
 
-            <!-- SLIDESHOW START -->
-            <figure class="slideshow-container">
-
-              <picture class="slide">
-                <img src="./PICTURE/sk-logo.jpg" alt="Primary School Logo">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/SKRM-2016.jpg" alt="Primary School Class Picture with Friends">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/SKRM-2015.jpg" alt="Me in Primary School">
-              </picture>
-
-              <nav class="dots">
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-              </nav>
-
-            </figure>
-            <!-- SLIDESHOW END -->
-
-            <ul class="tags">
-              <li>UPSR</li>
-              <li>Cyber Prefect</li>
-              <li>VLE FROG</li>
-            </ul>
+            <p class="work-tags">Information management · Records · Data · Technology</p>
           </article>
+        </div>
+      </div>
+    </section>
 
-          <!-- SECONDARY SCHOOL -->
-          <article class="project">
-            <h3>Secondary School</h3>
-            <p><strong>School:</strong> SMK Sultan Salahuddin Abdul Aziz Shah, Seksyen 2, Shah Alam</p>
-
-            <!-- SLIDESHOW START -->
-            <figure class="slideshow-container">
-
-              <picture class="slide">
-                <img src="./PICTURE/smk-logo.webp" alt="Secondary School Logo">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/smk-class.jpeg" alt="Class PICTUREs with Friends">
-              </picture>
-
-              <picture class="slide">
-                <img src="./PICTURE/smk-me2.jpeg" alt="Me in Secondary School">
-              </picture>
-
-              <nav class="dots">
-                <span class="dot"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-              </nav>
-
-            </figure>
-            <!-- SLIDESHOW END -->
-
-            <ul class="tags">
-              <li>SPM</li>
-              <li>Friendship</li>
-              <li>Learning Together</li>
-            </ul>
-          </article>
-
+    <section class="section section--rule">
+      <div class="container">
+        <div class="section-head">
+          <h2>School</h2>
         </div>
 
+        <div class="edu">
+          <article>
+            <div class="tl-head">
+              <h3>Primary school</h3>
+              <span class="meta">UPSR</span>
+            </div>
+            <p>SK Raja Muda, Seksyen 4, Shah Alam.</p>
+
+            <div class="slider" data-slider tabindex="0" role="group" aria-roledescription="carousel" aria-label="Primary school photos">
+              <div class="slide is-active"><img src="PICTURE/SKRM-2016.jpg" alt="Primary school class photo, 2016" width="960" height="541" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/SKRM-2015.jpg" alt="Danial in primary school, 2015" width="610" height="610" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/sk-logo.jpg" alt="SK Raja Muda logo" width="220" height="216" loading="lazy" /></div>
+
+              <div class="slider-nav">
+                <button data-prev aria-label="Previous photo">‹</button>
+                <button data-next aria-label="Next photo">›</button>
+              </div>
+              <div class="dots" role="tablist" aria-label="Choose photo">
+                <button class="dot is-active" role="tab" aria-selected="true" aria-label="Photo 1"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 2"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 3"></button>
+              </div>
+            </div>
+
+            <p class="work-tags">UPSR · Cyber prefect · VLE Frog</p>
+          </article>
+
+          <article>
+            <div class="tl-head">
+              <h3>Secondary school</h3>
+              <span class="meta">SPM</span>
+            </div>
+            <p>SMK Sultan Salahuddin Abdul Aziz Shah, Seksyen 2, Shah Alam.</p>
+
+            <div class="slider" data-slider tabindex="0" role="group" aria-roledescription="carousel" aria-label="Secondary school photos">
+              <div class="slide is-active"><img src="PICTURE/smk-class.jpeg" alt="Secondary school class photo" width="1280" height="958" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/smk-me2.jpeg" alt="Danial in secondary school" width="810" height="1080" loading="lazy" /></div>
+              <div class="slide"><img src="PICTURE/smk-logo.webp" alt="SMK logo" width="400" height="376" loading="lazy" /></div>
+
+              <div class="slider-nav">
+                <button data-prev aria-label="Previous photo">‹</button>
+                <button data-next aria-label="Next photo">›</button>
+              </div>
+              <div class="dots" role="tablist" aria-label="Choose photo">
+                <button class="dot is-active" role="tab" aria-selected="true" aria-label="Photo 1"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 2"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-label="Photo 3"></button>
+              </div>
+            </div>
+
+            <p class="work-tags">SPM · Friendship · Learning together</p>
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <article class="footer-contact">
-          <h3>Contact</h3>
-          <p>Want to collaborate, ask a question, or just say hi? Reach out:</p>
-          <ul class="contact-links">
-            <li><strong>Email:</strong> ibrahimdanial493@gmail.com</li>
-            <li><strong>Instagram:</strong> danialdondol</li>
-            <li><strong>TikTok:</strong> @danialdondol</li>
-          </ul>
-        </article>
-
-        <div class="footer-bottom">
-          <p>© 2025 Danial. All rights reserved.</p>
-          <a href="#top" class="back-top">Back to top</a>
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="wordmark">Danial</a>
+          <p class="footer-note">Front-end developer and designer in Shah Alam, Malaysia.</p>
         </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Elsewhere</h2>
+          <ul>
+            <li><a href="mailto:ibrahimdanial493@gmail.com">Email</a></li>
+            <li><a href="https://instagram.com/danialdondol" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://tiktok.com/@danialdondol" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2025</span> Danial</span>
+        <a href="#top">Back to top ↑</a>
       </div>
     </div>
   </footer>

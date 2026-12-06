@@ -4,133 +4,139 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gallery | Danial</title>
-  <meta name="description" content="Gallery of Danial – showcasing creative projects, designs, and visual work." />
+  <meta name="description" content="Photos of me, my friends, and the food in between." />
+  <meta name="theme-color" content="#ffffff" />
 
-  <!-- Google Fonts: Inter -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gallery | Danial" />
+  <meta property="og:description" content="Photos of me, my friends, and the food in between." />
 
-  <!-- Styles -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f1115'/><text x='50' y='70' font-size='58' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'>D</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Cosmic Background Layers -->
-  <span class="stars"></span>
-  <span class="stars2"></span>
-  <span class="stars3"></span>
-  <span class="nebula-clouds"></span>
-  <span class="nebula-clouds2"></span>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Header / Hero -->
-  <header id="top">
-    <div class="container">
-      <nav class="site-nav">
-        <a href="index.html" class="logo">Danial</a>
-        <input type="checkbox" id="nav-toggle" class="nav-toggle">
-        <label for="nav-toggle" class="nav-toggle-label">☰</label>
-        <ul class="nav-links">
+  <header class="site-header" id="top">
+    <div class="container bar">
+      <a href="index.html" class="wordmark">Danial</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <ul class="nav-list">
           <li><a href="biodata.html">Biodata</a></li>
           <li><a href="experience.html">Experience</a></li>
           <li><a href="education.html">Education</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
-
-      <div class="hero">
-        <h1>Gallery</h1>
-        <p>Just a Gallery for Me & My friends.</p>
-      </div>
     </div>
   </header>
+  <div class="scrim" aria-hidden="true"></div>
 
-  <!-- Main Content -->
-  <main>
-    <section class="section">
+  <main id="main">
+    <div class="page-head">
       <div class="container">
+        <h1>Gallery</h1>
+        <p>Photos of me, my friends, and the food in between. Click one to open it full size.</p>
+      </div>
+    </div>
 
-        <!-- Sec-1_ME -->
-        <h2>Myself</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="./PICTURE/DANIAL_1.jpeg" alt="Skyforge Homepage Design">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/DANIAL_2.jpeg" alt="Skyforge About Section">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/DANIAL_3.jpeg" alt="Skyforge Contact Form">
-          </figure>
+    <section class="section" data-nsd-interaction>
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="myself" aria-pressed="false">Myself</button>
+          <button class="filter" type="button" data-filter="friends" aria-pressed="false">Friends</button>
+          <button class="filter" type="button" data-filter="food" aria-pressed="false">Food</button>
+          <button class="filter" type="button" data-filter="recent" aria-pressed="false">Recent</button>
         </div>
+        <p class="count" id="gallery-count" aria-live="polite">12 photos</p>
 
-        <!-- Sec-2_AESTHETIC -->
-        <h2>Aesthetic</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="./PICTURE/FOOD.jpeg" alt="Monopoly Board Overview">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/FOOD2.jpeg  " alt="Monopoly Property Cards">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF_1.jpeg" alt="Monopoly Game Pieces">
-          </figure>
+        <div class="gallery-grid" id="gallery">
+          <a class="gallery-item" href="PICTURE/DANIAL_1.jpeg" data-cat="myself" data-lightbox="PICTURE/DANIAL_1.jpeg" data-caption="Myself">
+            <img src="PICTURE/DANIAL_1.jpeg" alt="Danial" width="640" height="1345" fetchpriority="high" />
+          </a>
+          <a class="gallery-item" href="PICTURE/DANIAL_2.jpeg" data-cat="myself" data-lightbox="PICTURE/DANIAL_2.jpeg" data-caption="Myself">
+            <img src="PICTURE/DANIAL_2.jpeg" alt="Danial" width="640" height="640" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/DANIAL_3.jpeg" data-cat="myself" data-lightbox="PICTURE/DANIAL_3.jpeg" data-caption="Myself">
+            <img src="PICTURE/DANIAL_3.jpeg" alt="Danial" width="480" height="1009" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/MYSELF_1.jpeg" data-cat="myself" data-lightbox="PICTURE/MYSELF_1.jpeg" data-caption="Myself">
+            <img src="PICTURE/MYSELF_1.jpeg" alt="Danial" width="768" height="960" loading="lazy" />
+          </a>
+
+          <a class="gallery-item" href="PICTURE/DANIAL_4.jpeg" data-cat="friends" data-lightbox="PICTURE/DANIAL_4.jpeg" data-caption="Friends">
+            <img src="PICTURE/DANIAL_4.jpeg" alt="With friends" width="750" height="1000" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/MYSELF2.jpeg" data-cat="friends" data-lightbox="PICTURE/MYSELF2.jpeg" data-caption="Friends">
+            <img src="PICTURE/MYSELF2.jpeg" alt="With friends" width="863" height="1080" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/MYSELF6.jpeg" data-cat="friends" data-lightbox="PICTURE/MYSELF6.jpeg" data-caption="Friends">
+            <img src="PICTURE/MYSELF6.jpeg" alt="With friends" width="810" height="1080" loading="lazy" />
+          </a>
+
+          <a class="gallery-item" href="PICTURE/FOOD.jpeg" data-cat="food" data-lightbox="PICTURE/FOOD.jpeg" data-caption="Food">
+            <img src="PICTURE/FOOD.jpeg" alt="Food" width="810" height="1080" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/FOOD2.jpeg" data-cat="food" data-lightbox="PICTURE/FOOD2.jpeg" data-caption="Food">
+            <img src="PICTURE/FOOD2.jpeg" alt="Food" width="810" height="1080" loading="lazy" />
+          </a>
+
+          <a class="gallery-item" href="PICTURE/MYSELF5.jpeg" data-cat="recent" data-lightbox="PICTURE/MYSELF5.jpeg" data-caption="Recent">
+            <img src="PICTURE/MYSELF5.jpeg" alt="Recent photo" width="810" height="1080" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/MYSELF10.jpeg" data-cat="recent" data-lightbox="PICTURE/MYSELF10.jpeg" data-caption="Recent">
+            <img src="PICTURE/MYSELF10.jpeg" alt="Recent photo" width="1280" height="960" loading="lazy" />
+          </a>
+          <a class="gallery-item" href="PICTURE/MYSELF8.jpeg" data-cat="recent" data-lightbox="PICTURE/MYSELF8.jpeg" data-caption="Recent">
+            <img src="PICTURE/MYSELF8.jpeg" alt="Recent photo" width="810" height="1080" loading="lazy" />
+          </a>
         </div>
-
-        <!-- Sec-3_Friends -->
-        <h2>Friends</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="./PICTURE/DANIAL_4.jpeg" alt="UI Concept 1">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF2.jpeg" alt="Branding Mockup">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF6.jpeg" alt="Mobile App Design">
-          </figure>
-        </div>
-
-        <!-- Sec-3_Latest Myself -->
-        <h2> Latest From Myself</h2>
-        <div class="gallery-grid">
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF5.jpeg" alt="Digital Illustration 1">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF10.jpeg" alt="Digital Illustration 2">
-          </figure>
-          <figure class="gallery-item">
-            <img src="./PICTURE/MYSELF8.jpeg" alt="Digital Illustration 3">
-          </figure>
-        </div>
-
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-content">
-        <article class="footer-contact">
-          <h3>Contact</h3>
-          <p>Want to collaborate, ask a question, or just say hi? Reach out:</p>
-          <ul class="contact-links">
-            <li><strong>Email:</strong> <a href="mailto:ibrahimdanial493@gmail.com">ibrahimdanial493@gmail.com</a></li>
-            <li><strong>Instagram:</strong> <a href="https://instagram.com/danialdondol" target="_blank" rel="noopener">instagram.com/danialdondol</a></li>
-            <li><strong>TikTok:</strong> <a href="https://tiktok.com/@danialdondol" target="_blank" rel="noopener">tiktok.com/@danialdondol</a></li>
-          </ul>
-          <p><a href="contact.html" class="link-arrow">Go to full contact page →</a></p>
-        </article>
-        <div class="footer-bottom">
-          <p>© 2025 Danial. All rights reserved.</p>
-          <a href="#top" class="back-top">Back to top</a>
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="wordmark">Danial</a>
+          <p class="footer-note">Front-end developer and designer in Shah Alam, Malaysia.</p>
         </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Elsewhere</h2>
+          <ul>
+            <li><a href="mailto:ibrahimdanial493@gmail.com">Email</a></li>
+            <li><a href="https://instagram.com/danialdondol" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://tiktok.com/@danialdondol" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2025</span> Danial</span>
+        <a href="#top">Back to top ↑</a>
       </div>
     </div>
   </footer>
 
-  <!-- Shared Script -->
   <script src="script.js"></script>
 </body>
 </html>
