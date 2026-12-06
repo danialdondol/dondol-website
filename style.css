@@ -395,46 +395,6 @@ body.nav-open{overflow:hidden}
 .edu article{padding-top:clamp(20px,3vw,28px);border-top:1px solid var(--line)}
 .edu .facts{margin-top:16px}
 
-/* ---------- slider ---------- */
-.slider{
-  position:relative;
-  margin-top:20px;
-  border-radius:var(--r-media);
-  overflow:hidden;
-  background:var(--fill);
-}
-.slider .slide{display:none}
-.slider .slide.is-active{display:block}
-.slider .slide img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.slider--tall .slide img{aspect-ratio:3/4}
-
-.slider-nav{
-  position:absolute;inset:0;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 12px;
-  pointer-events:none;
-}
-.slider-nav button{
-  pointer-events:auto;
-  width:36px;height:36px;
-  display:grid;place-items:center;
-  border-radius:50%;
-  background:rgba(255,255,255,.92);
-  border:1px solid var(--line-strong);
-  color:var(--ink);
-  font-size:1rem;line-height:1;
-  transition:background .16s;
-}
-.slider-nav button:hover{background:#fff}
-
-.dots{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
-.dot{
-  width:6px;height:6px;border-radius:50%;
-  background:var(--line-strong);
-  transition:background .16s,width .2s var(--ease);
-}
-.dot.is-active{width:18px;border-radius:3px;background:var(--ink)}
-
 /* ---------- contact rows ---------- */
 .contact-list{display:grid;border-top:1px solid var(--line)}
 .contact-row{
